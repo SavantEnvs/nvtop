@@ -1,0 +1,18 @@
+pos:	0
+flags:	02100002
+drm-driver:	i915
+drm-client-id:	7
+drm-pdev:	0000:00:02.0
+drm-total-system0:	12 MiB
+drm-shared-system0:	1 MiB
+drm-resident-system0:	12 MiB
+drm-total-local0:	64 MiB
+drm-resident-local0:	60 MiB
+drm-shared-local0:	4 KiB
+drm-engine-render:	5 ns
+drm-engine-copy:	0 ns
+drm-engine-video:	7 ns
+drm-engine-capacity-video:	2
+drm-engine-video-enhance:	0 ns
+drm-engine-compute:	6 ns
+drm-engine-capacity-compute:	4

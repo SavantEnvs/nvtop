@@ -1,0 +1,11 @@
+project: savantenvs/nvtop
+target: fdinfo_intel_xe
+
+cmds:
+  - cmd: /mayhem/fdinfo_intel_xe
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fdinfo_intel_xe/testsuite

@@ -1,0 +1,11 @@
+project: savantenvs/nvtop
+target: fdinfo_panfrost
+
+cmds:
+  - cmd: /mayhem/fdinfo_panfrost
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fdinfo_panfrost/testsuite

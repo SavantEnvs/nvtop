@@ -1,0 +1,11 @@
+project: savantenvs/nvtop
+target: fdinfo_v3d
+
+cmds:
+  - cmd: /mayhem/fdinfo_v3d
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fdinfo_v3d/testsuite

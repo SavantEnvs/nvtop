@@ -1,0 +1,10 @@
+project: savantenvs/nvtop
+target: cli
+
+cmds:
+  - cmd: /mayhem/nvtop_cli @@
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli/testsuite
